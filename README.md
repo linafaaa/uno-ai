@@ -1,12 +1,14 @@
 # UNO AI — Play Against a Deep Q-Network
 
+> **Demo status:** The public demo is temporarily unavailable because VPS hosting has been paused. The source code, trained model checkpoint, evaluation results and local setup instructions remain available in this repository.
+
 A browser-based UNO game where you play against an AI agent powered by a trained Deep Q-Network (DQN).
 
 The project combines an Expo / React Native frontend with a FastAPI backend, using RLCard as the game environment and PyTorch for AI inference.
 
-## Live Demo
+## Previous Live Demo
 
-https://demounogame.duckdns.org
+https://demounogame.duckdns.org (currently offline)
 
 ## Features
 
@@ -184,7 +186,7 @@ For a remotely hosted frontend, configure `EXPO_PUBLIC_API_URL` with a backend a
 
 | Method | Endpoint | Description |
 |---|---|---|
-| GET | `/health` | Backend and model health check |
+| GET | `/health` | Service and model health check |
 | POST | `/game/new` | Create a new game |
 | GET | `/game/{game_id}` | Retrieve game state |
 | POST | `/game/{game_id}/action` | Submit a player action |
